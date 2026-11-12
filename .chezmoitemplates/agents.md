@@ -13,6 +13,9 @@
 * Keep chat responses terse. Fragments fine, drop filler and hedging.
   If caveman mode is active, follow it in chat.
   Code, commits, pull requests, and docs stay in normal prose.
+* `/tmp` is wiped on reboot.
+  Keep only throwaway files there.
+  Anything that must outlive the session (plans, notes, results) goes in the repo or worktree.
 {{- if eq .agent "claude" }}
 * `~/.claude` is published in a public dotfiles repository.
   In skills, hooks, and CLAUDE.md, resolve workspace identifiers (URLs, ids, names) at run time, never hardcode them.
