@@ -51,7 +51,7 @@ at_version "$bin/helm-docs" "$helm_docs_version" || install_tar \
 
 # trufflehog
 # renovate: datasource=github-releases depName=trufflesecurity/trufflehog
-trufflehog_version="3.100.0"
+trufflehog_version="3.100.1"
 at_version "$bin/trufflehog" "$trufflehog_version" || install_tar \
   "https://github.com/trufflesecurity/trufflehog/releases/download/v${trufflehog_version}/trufflehog_${trufflehog_version}_linux_${th_arch}.tar.gz" \
   trufflehog
@@ -65,7 +65,7 @@ at_version "$bin/htmltest" "$htmltest_version" || install_tar \
 
 # uv ships uv + uvx; the release tag has no leading v.
 # renovate: datasource=github-releases depName=astral-sh/uv
-uv_version="0.13.10"
+uv_version="0.13.12"
 at_version "$bin/uv" "$uv_version" || install_tar \
   "https://github.com/astral-sh/uv/releases/download/${uv_version}/uv-${uv_arch}-unknown-linux-gnu.tar.gz" \
   uv uvx
