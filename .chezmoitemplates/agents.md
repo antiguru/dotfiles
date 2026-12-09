@@ -27,6 +27,10 @@
   It sets cgroup `memory.max`, so the program is OOM-killed at the cap and exits 137.
 * Never use `systemd-run` for this.
   It needs a D-Bus socket that claude-jail does not have.
+* In a pipeline the exit status is the last command's: `cmd | tail` hides a failure of `cmd`.
+  Check `${PIPESTATUS[0]}`, or run without the pipe.
+* Commit before starting a long test or gate run.
+  A run that outlives the session must not take uncommitted work with it.
 * Never use `pkill -f` or `pgrep -f PATTERN` inside a tool call.
   The pattern matches the calling shell's own command line, so it kills the shell or makes wait loops never finish.
   Kill or wait by PID, or put cleanup in a script file whose name does not match.
