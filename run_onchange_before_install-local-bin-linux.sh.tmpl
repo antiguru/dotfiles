@@ -44,7 +44,7 @@ fi
 
 # helm-docs
 # renovate: datasource=github-releases depName=norwoodj/helm-docs
-helm_docs_version="1.14.2"
+helm_docs_version="1.15.1"
 at_version "$bin/helm-docs" "$helm_docs_version" || install_tar \
   "https://github.com/norwoodj/helm-docs/releases/download/v${helm_docs_version}/helm-docs_${helm_docs_version}_Linux_${helm_arch}.tar.gz" \
   helm-docs
