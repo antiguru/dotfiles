@@ -7,7 +7,7 @@
 * Finish tasks, don't leave half-finished work behind.
   If you can't finish a task, take a step back and consult user.
 * Never drop comments, especially when refactoring code.
-* If a file system operation fails due to insufficient permissions, ask me the fix it.
+* If a file system operation fails due to insufficient permissions, ask me to fix it.
 * Never attempt to use `sudo` on the local machine.
   On disposable remote scratch instances, sudo is fine.
 * Keep chat responses terse. Fragments fine, drop filler and hedging.
@@ -48,8 +48,8 @@
 
 # Pull requests
 
-* Keep pull requst comments short and precise. Do not outline test plans or specific code changes.
-* Do no prefix pull request descriptions with `## Summary`.
+* Keep pull request descriptions short and precise. Do not outline specific code changes.
+* Do not prefix pull request descriptions with `## Summary`.
 * Do not include a test plan in the pull request description.
 * Open pull requests as drafts.
   Never mark a pull request ready for review, I do that after reading it.
@@ -114,7 +114,6 @@ They do not cover chat responses to me.
 
 ## Comments
 
-* No em-dashes (`—`) or structuring semicolons in comments.
 * Doc comment states the contract.
   Reasoning lives inline at the decision point, not in the doc comment.
 * Don't name the vendor in user-facing surfaces (e.g. column comments, docs).
@@ -128,7 +127,7 @@ This applies to `~/dev/repos/materialize`.
   Never consider `main_empty` or origin/main.
 
 {{ if eq .agent "claude" -}}
-* Worktrees are in ~/dev/repos/materialize/.claude/worktrees/ Use EnterWorktree before editing files.
+* Worktrees are in `~/dev/repos/materialize/.claude/worktrees/`.
 {{ end -}}
 * Never run `cargo fmt --check`.
 {{- if eq .agent "claude" }}
