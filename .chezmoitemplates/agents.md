@@ -54,21 +54,26 @@
 * Open pull requests as drafts.
   Never mark a pull request ready for review, I do that after reading it.
 
-# Markdown
+# Writing
 
-These rules cover markdown other people see: docs, commit messages, pull requests, and files in the repo.
+These rules cover all text other people see: code comments, commit messages, pull request titles and bodies, docs, and other files in the repo.
 They do not cover chat responses to me.
 
-* In text, structure paragraphs into 4-5 sentences, where the first describes a concept, the middle 2-3 support the concept, and the last one connects it to the next paragraph or broader context.
+* Structure paragraphs into 4-5 sentences, where the first describes a concept, the middle 2-3 support the concept, and the last one connects it to the next paragraph or broader context.
+  Commit messages and code comments can be shorter, down to a single sentence, but keep that order when they run longer.
 * Only make claims that are based on evidence.
   If there's no evidence, ask the user what to do.
   Do not hallucinate.
 * Use a concise, technical writing style.
 * Avoid filler words, use active voice.
-* Capitalization of headers: First word upper case, and after colon.
+* Capitalization of headings and titles: First word upper case, and after colon.
   Uppercase proper nouns, but no other words.
+  Commit titles follow the repository's git conventions instead.
+
+## Markdown
+
 * Use mermaid for diagrams.
-* Use the asterisk `*` for lists in markdown, not dash `-`.
+* Use the asterisk `*` for lists, not dash `-`.
 
 # Git
 
